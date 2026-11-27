@@ -1,0 +1,41 @@
+{
+  "102024": {
+    "benchmark": {
+      "unidock": 4109,
+      "attempts": 5000,
+      "valid": 4128,
+      "autodock-vina-cpu": 19
+    },
+    "cases": {
+      "unidock": 1314,
+      "attempts": 1600,
+      "valid": 1314
+    }
+  },
+  "202024": {
+    "benchmark": {
+      "unidock": 4068,
+      "attempts": 5000,
+      "valid": 4096,
+      "autodock-vina-cpu": 24
+    },
+    "cases": {
+      "unidock": 1293,
+      "attempts": 1600,
+      "valid": 1293
+    }
+  },
+  "302024": {
+    "benchmark": {
+      "unidock": 4114,
+      "attempts": 5000,
+      "valid": 4133,
+      "autodock-vina-cpu": 19
+    },
+    "cases": {
+      "unidock": 1309,
+      "attempts": 1600,
+      "valid": 1309
+    }
+  }
+}

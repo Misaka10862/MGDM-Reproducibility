@@ -1,0 +1,52 @@
+{
+  "checkpoint_step": 20000,
+  "pockets": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "attempts_per_pocket": 10,
+  "modes": {
+    "full": {
+      "attempts": 200,
+      "valid": 166,
+      "connected": 162,
+      "qed": 0.5355968538707936,
+      "near_fraction": 0.9019029461961534,
+      "severe_close_fraction": 0.00019290123456790122
+    },
+    "cross_attention_off": {
+      "attempts": 200,
+      "valid": 169,
+      "connected": 166,
+      "qed": 0.5393199253806052,
+      "near_fraction": 0.880232705726094,
+      "severe_close_fraction": 0.0
+    },
+    "pocket_signal_off": {
+      "attempts": 200,
+      "valid": 188,
+      "connected": 102,
+      "qed": 0.4460505896727546,
+      "near_fraction": 0.9661043069858465,
+      "severe_close_fraction": 0.0675530198262214
+    }
+  }
+}

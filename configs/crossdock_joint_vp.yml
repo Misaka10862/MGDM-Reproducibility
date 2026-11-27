@@ -1,0 +1,49 @@
+model:
+  type: diffusion
+  network: mgdm_adapter_pocket
+  encoder_type: painn
+  hidden_dim: 128
+  protein_hidden_dim: 128
+  num_convs: 3
+  num_convs_local: 3
+  protein_num_convs: 2
+  cutoff: 3.0
+  g_cutoff: 6.0
+  encoder_cutoff: 6.0
+  position_process: vp
+  node_loss_weight: 0.15
+  painn_feature_limit: 20.0
+  time_emb: true
+  atom_num_emb: false
+  mlp_act: relu
+  beta_schedule: sigmoid
+  beta_start: 1.0e-4
+  beta_end: 2.0e-2
+  num_diffusion_timesteps: 1000
+  edge_order: 3
+  edge_encoder: mlp
+  context: null
+  vae_context: false
+  atom_type: 10
+  num_atom: 10
+  protein_feature_dim: 31
+
+train:
+  seed: 2024
+  batch_size: 8
+  max_grad_norm: 10.0
+  optimizer:
+    type: adam
+    lr: 1.0e-4
+    weight_decay: 0.0
+    beta1: 0.95
+    beta2: 0.999
+  scheduler:
+    type: plateau
+    factor: 0.6
+    patience: 10
+    min_lr: 1.0e-6
+
+dataset:
+  name: crossdock
+  type: pl

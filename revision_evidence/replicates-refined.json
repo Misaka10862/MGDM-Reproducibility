@@ -1,0 +1,1337 @@
+{
+  "runs": [
+    {
+      "seed": 102024,
+      "metrics": {
+        "validity": 0.8256,
+        "novelty": 1.0,
+        "uniqueness": 1.0,
+        "sim_ref": 0.11664552854406371,
+        "vina": -6.851656492248062,
+        "qed": 0.6278731910687653,
+        "sa": 0.6727249629556532,
+        "logp": 1.7958558042635673,
+        "tpsa": 97.60753149224807,
+        "js_cc": 0.006191506903718709,
+        "js_pairs": 0.001632991095396984,
+        "mean_rings": 3.05765503875969,
+        "median_mmff_rmsd": 0.9316189668551242,
+        "tpsa_sd": 76.75553001430967,
+        "logp_sd": 2.3771236984232056
+      },
+      "docked": 4128,
+      "connected": 4128,
+      "sha256": {
+        "samples/manifest.json": "19502ca9f91b0c56e93def9b5fb98f0acec152870be46bd9b082258fa8cced92",
+        "unidock/summary.json": "b038f0b1ce5b26a61b0e5baf2c324a6e7195a31128967d0a22a05ccee2ef1ba1",
+        "unidock/molecules.csv": "c504d468540cf7550332264f038ad5ffb913c55d8a60e080d2325e6d61912b77",
+        "cases/input/manifest.json": "7dba455c9349536737bded7183cb4a158f02d59912dda8868f2f39a5d923bf64",
+        "cases/unidock/manifest.json": "92d5f08e30820a0d7ddb6e4f78f047bc0efc1c656469d3ba8d9d08874ef33e7a",
+        "cases/unidock/1G5S-all-ranked.csv": "18999262f1b20cecbd18868ea10afa8b783ad6bd5650a27881136c6ba1332ff2",
+        "cases/unidock/1G5S-ranking.csv": "77c2b7a290a69cccc7b48181bddf5113e8a69d600c29b00c2a330d619180e1b2",
+        "cases/unidock/3CTJ-all-ranked.csv": "155de64af422b3c26071f2f1b1977ccd90b6f4a7212512e653c0db1ddd2ca89c",
+        "cases/unidock/3CTJ-ranking.csv": "568599f3d4effc46402b07d3e673786eac29f98d79bf0a04619815cfd90b3873",
+        "cases/unidock/1H00-all-ranked.csv": "f0fc41899a0e8bec7404e4aa7baec6a48c82056f1d611d204d30e26e24d63af7",
+        "cases/unidock/1H00-ranking.csv": "f3924aa73f949b7dc5cffa5089be6f2a4768bd7bd989652901af9ef4ee9db6b4",
+        "cases/unidock/7S15-all-ranked.csv": "441868619e104fe7ae26e09319e800b7715a226b47a45772a68b1bba92f7ade4",
+        "cases/unidock/7S15-ranking.csv": "668a98f93d1df8049a060b349a3688cb577910861c2b3a043bd823ae72daada3",
+        "cases/analogue-refinement/summary.json": "cc81f2ec5e078850aa3ce3d644a23b5547de44e410f13de07d54370687a6fc7c"
+      },
+      "compound_sd": {
+        "vina": 1.7171843353005667,
+        "qed": 0.23589249183035227,
+        "sa": 0.10700020789490335,
+        "logp": 2.3771236984232056,
+        "tpsa": 76.75553001430967
+      },
+      "docking_engines": {
+        "unidock": 4109,
+        "autodock-vina-cpu": 19
+      },
+      "cases": {
+        "1G5S": {
+          "vina": -10.678,
+          "qed": 0.8600765015802728,
+          "sa": 0.7083434548688543,
+          "sample": 328,
+          "ranked": 24
+        },
+        "3CTJ": {
+          "vina": -9.006,
+          "qed": 0.88699402873823,
+          "sa": 0.7339048033968694,
+          "sample": 246,
+          "ranked": 41
+        },
+        "1H00": {
+          "vina": -9.441,
+          "qed": 0.8653093197788606,
+          "sa": 0.7428616667588438,
+          "sample": 373,
+          "ranked": 37
+        },
+        "7S15": {
+          "vina": -10.91,
+          "qed": 0.8274322789360802,
+          "sa": 0.6726097114306628,
+          "sample": 136,
+          "ranked": 1
+        }
+      },
+      "refined_cases": {
+        "1G5S": {
+          "vina": -10.678,
+          "qed": 0.8600765015802728,
+          "sa": 0.7083434548688543,
+          "sample": 328,
+          "source": "initial_case_ranking",
+          "candidate_count": 63,
+          "docked_analogues": 63
+        },
+        "3CTJ": {
+          "analogue": 40,
+          "parent_sample": 55,
+          "smiles": "Cc1cc(O)cc(N2CCN(CC3=c4ccccc4=NC3C)CC2)n1",
+          "qed": 0.9116553716012876,
+          "sa": 0.7407003761346326,
+          "logp": 1.0902199999999997,
+          "tpsa": 51.96,
+          "vina": -9.112,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 70,
+          "docked_analogues": 70
+        },
+        "1H00": {
+          "analogue": 4,
+          "parent_sample": 373,
+          "smiles": "CC1=CN=C(NC2CCCCC2)CC1=C1C=NN=C1c1ccc(O)cc1",
+          "qed": 0.8444249918240069,
+          "sa": 0.7433625353587385,
+          "logp": 4.105600000000003,
+          "tpsa": 69.34,
+          "vina": -10.248,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 73,
+          "docked_analogues": 73
+        },
+        "7S15": {
+          "analogue": 2,
+          "parent_sample": 136,
+          "smiles": "Cc1ccc(CC2CC3C4CCc5cc(O)ccc5C4CCC3(C)C2O)nc1",
+          "qed": 0.7916984726649107,
+          "sa": 0.66320279657375,
+          "logp": 4.781420000000003,
+          "tpsa": 53.35,
+          "vina": -11.107,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 10,
+          "docked_analogues": 10
+        }
+      }
+    },
+    {
+      "seed": 202024,
+      "metrics": {
+        "validity": 0.8192,
+        "novelty": 1.0,
+        "uniqueness": 1.0,
+        "sim_ref": 0.11792554315222212,
+        "vina": -6.828772727272727,
+        "qed": 0.6271245333266646,
+        "sa": 0.6728305109525542,
+        "logp": 1.7968220654296887,
+        "tpsa": 97.5371728515625,
+        "js_cc": 0.006059526460048598,
+        "js_pairs": 0.0016579791420444916,
+        "mean_rings": 3.060791015625,
+        "median_mmff_rmsd": 0.9145395742263183,
+        "tpsa_sd": 76.78704734622735,
+        "logp_sd": 2.3637701857772715
+      },
+      "docked": 4092,
+      "connected": 4096,
+      "sha256": {
+        "samples/manifest.json": "dc5b5889bc844a1b6b36738cf66c1e9b6dd4c5295c00de438c4f2e40e34fc117",
+        "unidock/summary.json": "b1d3030f1905f6a4b950be43d67b27a6d2cc2773dea53329f224059a0b3ffa27",
+        "unidock/molecules.csv": "5876adc03cc56bc17235adebcac7edba91aa6a5ebaa44b7f298cc6f6c9de0820",
+        "cases/input/manifest.json": "03ac888ae89034054b22c5deecd3072260cffaf77675caabfe3492c9c5759801",
+        "cases/unidock/manifest.json": "7bfe6539c2e696146b136a532d000b01cfb6ea9273cff071bbb650e12b33017c",
+        "cases/unidock/1G5S-all-ranked.csv": "a563c1fce7d457791a474e9d9b6f46805cc22e7ce8cf32d998c5972a6580c0d3",
+        "cases/unidock/1G5S-ranking.csv": "c844b58a24e917e67bb39a60887fb879d03513332ce8e0e241e78b5a513bbb0a",
+        "cases/unidock/3CTJ-all-ranked.csv": "3dae028c7315386f11281687f0c9d772f14749f4ae9df35b01a84cc83ca72fb6",
+        "cases/unidock/3CTJ-ranking.csv": "aa0915559419a3e9edec81f87fffb8b0f46e8c0c500533e8b0cfeb3f85728621",
+        "cases/unidock/1H00-all-ranked.csv": "e69f8c19ab511fd714317d39acdd805c433ed67cae84e58ad83c3f3726c4ee4c",
+        "cases/unidock/1H00-ranking.csv": "18c7e173dbf894ef9c1fa5a62ff1dccdfb94d51e27596b96bb7eee1088189efa",
+        "cases/unidock/7S15-all-ranked.csv": "98a18e726eb7218a240e0c279a36b1a32434845d1733f6c840fbd3920742975f",
+        "cases/unidock/7S15-ranking.csv": "160d4eb4c16cff4bd1bd483d222d9970a3fb5391eb0573a0221a1abbab14eabc",
+        "cases/analogue-refinement/summary.json": "ea8979bf6a8d5e0640f9c1c37c21926d7a8e94debb631b3060db87077c03649d"
+      },
+      "compound_sd": {
+        "vina": 2.226421315048159,
+        "qed": 0.23445909052790273,
+        "sa": 0.10774008933032683,
+        "logp": 2.3637701857772715,
+        "tpsa": 76.78704734622735
+      },
+      "docking_engines": {
+        "unidock": 4068,
+        "autodock-vina-cpu": 24
+      },
+      "cases": {
+        "1G5S": {
+          "vina": -10.393,
+          "qed": 0.8434287519304439,
+          "sa": 0.7428042357635969,
+          "sample": 304,
+          "ranked": 27
+        },
+        "3CTJ": {
+          "vina": -8.997,
+          "qed": 0.88699402873823,
+          "sa": 0.7389710322899276,
+          "sample": 281,
+          "ranked": 41
+        },
+        "1H00": {
+          "vina": -9.445,
+          "qed": 0.8653093197788606,
+          "sa": 0.7428616667588438,
+          "sample": 189,
+          "ranked": 42
+        },
+        "7S15": {
+          "vina": -10.454,
+          "qed": 0.8274322789360802,
+          "sa": 0.6739722360854952,
+          "sample": 269,
+          "ranked": 1
+        }
+      },
+      "refined_cases": {
+        "1G5S": {
+          "analogue": 5,
+          "parent_sample": 304,
+          "smiles": "OC1=CN=C(NC2CCCCC2)CC1=C1C=NN=C1c1ccc(F)c(F)c1",
+          "qed": 0.8201604362942466,
+          "sa": 0.73166660910544,
+          "logp": 4.173800000000003,
+          "tpsa": 69.34,
+          "vina": -10.934,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 36,
+          "docked_analogues": 36
+        },
+        "3CTJ": {
+          "analogue": 97,
+          "parent_sample": 16,
+          "smiles": "CC1N=c2ccccc2=C1CN1CCN(c2cc(O)cc(F)n2)CC1",
+          "qed": 0.8445950318624924,
+          "sa": 0.7296149060491622,
+          "logp": 0.9208999999999996,
+          "tpsa": 51.96,
+          "vina": -9.055,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 107,
+          "docked_analogues": 107
+        },
+        "1H00": {
+          "analogue": 9,
+          "parent_sample": 189,
+          "smiles": "Oc1ccc(C2=NN=C(F)C2=C2C=CN=C(NC3CCCCC3)C2)cc1",
+          "qed": 0.8441345353727863,
+          "sa": 0.7280592964923418,
+          "logp": 4.012700000000002,
+          "tpsa": 69.34,
+          "vina": -9.746,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 83,
+          "docked_analogues": 83
+        },
+        "7S15": {
+          "analogue": 4,
+          "parent_sample": 269,
+          "smiles": "Cc1cc(CC2CC3C4CCc5cc(O)ccc5C4CCC3(C)C2O)ccn1",
+          "qed": 0.7916984726649107,
+          "sa": 0.6623637581122117,
+          "logp": 4.781420000000003,
+          "tpsa": 53.35,
+          "vina": -11.214,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 11,
+          "docked_analogues": 11
+        }
+      }
+    },
+    {
+      "seed": 302024,
+      "metrics": {
+        "validity": 0.8266,
+        "novelty": 1.0,
+        "uniqueness": 1.0,
+        "sim_ref": 0.11642629418356587,
+        "vina": -6.835548753931769,
+        "qed": 0.6303013962091044,
+        "sa": 0.6733262747398919,
+        "logp": 1.8257113452697815,
+        "tpsa": 96.51786111783208,
+        "js_cc": 0.006517676588727402,
+        "js_pairs": 0.0016928967286497594,
+        "mean_rings": 3.0585531091217035,
+        "median_mmff_rmsd": 0.9321496845207863,
+        "tpsa_sd": 74.13854012840899,
+        "logp_sd": 2.329304698749663
+      },
+      "docked": 4133,
+      "connected": 4133,
+      "sha256": {
+        "samples/manifest.json": "59913e3dd2ef1110bf1d33b0967c550be782c82c8d39040dbe27602e2ca98d26",
+        "unidock/summary.json": "bab0198412162970b81db8f28632dbcdc070d96dde3f57eba7f17347780c1bb1",
+        "unidock/molecules.csv": "9a141d7cd57e4d787c7faac28ca201b7f8144966f7f381e672d91322483284af",
+        "cases/input/manifest.json": "27f4d9f993133b52bb68c7c5121c088c3f6e24ab228de747a301a67fa56d9bd9",
+        "cases/unidock/manifest.json": "a0b00b1bb266242a95b5547c0ca1dda84a9ff92b5f823ec954e1bfaae27e5ab0",
+        "cases/unidock/1G5S-all-ranked.csv": "45e03fd77bf59fd8fc778304194d13bcd2bd954e604b4c592a892eaef8ef4262",
+        "cases/unidock/1G5S-ranking.csv": "8d7ed95fd2deb535b8015d6f4f4b53df3373f626a169ff9bdefe742ec5ea0481",
+        "cases/unidock/3CTJ-all-ranked.csv": "07b3e7521c20b8c2b17d73a28dcc8e737a98e190994572527060a27c7752ce3e",
+        "cases/unidock/3CTJ-ranking.csv": "5d8889eabbea16b12531e98ae2a2b27dd033b3ef04a55b519047d23aa1e02d0f",
+        "cases/unidock/1H00-all-ranked.csv": "677558bbb1c09006e0272238f26ab4609e00fb951fc616d404e1b045ceab4248",
+        "cases/unidock/1H00-ranking.csv": "a0e88afb81f57557f295e19ef416717645b8ba33f49741256713e778ff54e098",
+        "cases/unidock/7S15-all-ranked.csv": "74279a1cb600a5448adeed166cc5cd55a3c162b5bb5f9c09ab08a5c3fcf3011f",
+        "cases/unidock/7S15-ranking.csv": "613df500eb0fc4b65537749b6f13b1490a67395bb5c73aa1b0ff420b85944a5b",
+        "cases/analogue-refinement/summary.json": "beaab25202f324f15b65a5a72d2cd91c31164f7421a9d7cf56ab41f9a35ba568"
+      },
+      "compound_sd": {
+        "vina": 1.7746246851515692,
+        "qed": 0.2323658058226519,
+        "sa": 0.10749919971788956,
+        "logp": 2.329304698749663,
+        "tpsa": 74.13854012840899
+      },
+      "docking_engines": {
+        "unidock": 4114,
+        "autodock-vina-cpu": 19
+      },
+      "cases": {
+        "1G5S": {
+          "vina": -10.603,
+          "qed": 0.8600765015802728,
+          "sa": 0.708958839484239,
+          "sample": 312,
+          "ranked": 24
+        },
+        "3CTJ": {
+          "vina": -9.101,
+          "qed": 0.88699402873823,
+          "sa": 0.7389710322899276,
+          "sample": 101,
+          "ranked": 36
+        },
+        "1H00": {
+          "vina": -9.365,
+          "qed": 0.8653093197788606,
+          "sa": 0.7428616667588438,
+          "sample": 169,
+          "ranked": 32
+        },
+        "7S15": {
+          "vina": -10.588,
+          "qed": 0.7674296986297552,
+          "sa": 0.6841230834980842,
+          "sample": 301,
+          "ranked": 1
+        }
+      },
+      "refined_cases": {
+        "1G5S": {
+          "vina": -10.603,
+          "qed": 0.8600765015802728,
+          "sa": 0.708958839484239,
+          "sample": 312,
+          "source": "initial_case_ranking",
+          "candidate_count": 82,
+          "docked_analogues": 82
+        },
+        "3CTJ": {
+          "vina": -9.101,
+          "qed": 0.88699402873823,
+          "sa": 0.7389710322899276,
+          "sample": 101,
+          "source": "initial_case_ranking",
+          "candidate_count": 91,
+          "docked_analogues": 91
+        },
+        "1H00": {
+          "analogue": 1,
+          "parent_sample": 169,
+          "smiles": "CC1=CN=C(NC2CCCCC2)CC1=C1C=NN=C1c1ccc(O)cc1",
+          "qed": 0.8444249918240069,
+          "sa": 0.7433625353587385,
+          "logp": 4.105600000000003,
+          "tpsa": 69.34,
+          "vina": -10.075,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 73,
+          "docked_analogues": 73
+        },
+        "7S15": {
+          "analogue": 1,
+          "parent_sample": 301,
+          "smiles": "COc1ccc2c(c1)CCC1C2CCC2(C)C(O)C(Cc3cccc(C(N)=O)n3)CC12",
+          "qed": 0.7861399894073985,
+          "sa": 0.6632007058757066,
+          "logp": 3.874900000000002,
+          "tpsa": 85.44,
+          "vina": -10.727,
+          "vina_engine": "unidock",
+          "source": "local_analogue",
+          "candidate_count": 2,
+          "docked_analogues": 2
+        }
+      }
+    }
+  ],
+  "protocol": {
+    "sampling": {
+      "checkpoint_sha256": "6f2370bfc7bade237294d5f01ddc97b081d53b282dabededf441a155ed7948ef",
+      "checkpoint_step": 20000,
+      "split_sha256": "7ba210bc9b8a89034b8e189f26dd055141b0cbcc7aab66898d68e84140ad6e3b",
+      "test_pockets": 100,
+      "samples_per_pocket": 50,
+      "steps": 250,
+      "method": "generalized",
+      "eta": 1.0,
+      "bf16": true,
+      "batch_size": 10,
+      "atom_update": "legacy",
+      "atom_numbers": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17
+      ],
+      "initialization": "gaussian",
+      "bounded_clean_state": false,
+      "molecular_graphs": "per_pocket_sdf",
+      "torsion_weight": 0.0,
+      "template_bank_sha256": "625222d4d1ad1320fb49a7a7e4c6d18332f056cf19c21f2fd2bf7c47886c3f83",
+      "calibration_sha256": "cda23b689dd3758981583e328e64a0ac7967bfdfe888a031edd2314f8d4492cd"
+    },
+    "engine": "Uni-Dock v1.2.0",
+    "binary_sha256": "08eef4d420f0923f61c6a8ed8194009e618275d00ce62a53b15bf2b07f2b4a6b",
+    "search_mode": "fast",
+    "score": "vina",
+    "cpu_fallback": {
+      "engine": "autodock-vina",
+      "exhaustiveness": 4,
+      "cpus": 2,
+      "timeout_seconds": 90
+    }
+  },
+  "case_protocol": {
+    "sampling": {
+      "checkpoint_sha256": "6f2370bfc7bade237294d5f01ddc97b081d53b282dabededf441a155ed7948ef",
+      "checkpoint_step": 20000,
+      "samples_per_pocket": 400,
+      "steps": 250,
+      "batch_size": 16,
+      "method": "generalized",
+      "eta": 1.0,
+      "bf16": true,
+      "atom_update": "legacy",
+      "docking": "none",
+      "exhaustiveness": 8,
+      "dock_cpus": 8,
+      "atom_numbers": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17
+      ],
+      "initialization": "gaussian",
+      "refine_iterations": 0,
+      "bounded_clean_state": false,
+      "molecular_graphs": "per_pocket_sdf",
+      "torsion_weight": 0.0,
+      "template_bank_sha256": "625222d4d1ad1320fb49a7a7e4c6d18332f056cf19c21f2fd2bf7c47886c3f83",
+      "calibration_sha256": "cda23b689dd3758981583e328e64a0ac7967bfdfe888a031edd2314f8d4492cd"
+    },
+    "engine": "Uni-Dock v1.2.0",
+    "search_mode": "balance",
+    "binary_sha256": "08eef4d420f0923f61c6a8ed8194009e618275d00ce62a53b15bf2b07f2b4a6b",
+    "score": "vina",
+    "case_docking_fraction": 0.25,
+    "case_property_minima": {
+      "qed": 0.74,
+      "sa": 0.65
+    },
+    "cpu_fallback": {
+      "engine": "autodock-vina",
+      "exhaustiveness": 4,
+      "cpus": 2,
+      "timeout_seconds": 90
+    }
+  },
+  "benchmark": {
+    "validity": {
+      "paper": 0.827,
+      "runs": [
+        0.8256,
+        0.8192,
+        0.8266
+      ],
+      "mean": 0.8238,
+      "run_sd": 0.004014971979976924,
+      "mean_minus_paper": -0.0031999999999999806,
+      "observed_range": [
+        0.8192,
+        0.8266
+      ],
+      "single_run_prediction_95pct": [
+        0.803852513386084,
+        0.843747486613916
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "novelty": {
+      "paper": 1.0,
+      "runs": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "run_sd": 0.0,
+      "mean_minus_paper": 0.0,
+      "observed_range": [
+        1.0,
+        1.0
+      ],
+      "single_run_prediction_95pct": [
+        1.0,
+        1.0
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": true
+    },
+    "uniqueness": {
+      "paper": 0.989,
+      "runs": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "run_sd": 0.0,
+      "mean_minus_paper": 0.01100000000000001,
+      "observed_range": [
+        1.0,
+        1.0
+      ],
+      "single_run_prediction_95pct": [
+        1.0,
+        1.0
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "sim_ref": {
+      "paper": 0.119,
+      "runs": [
+        0.11664552854406371,
+        0.11792554315222212,
+        0.11642629418356587
+      ],
+      "mean": 0.11699912195995056,
+      "run_sd": 0.0008097580473963238,
+      "mean_minus_paper": -0.0020008780400494336,
+      "observed_range": [
+        0.11642629418356587,
+        0.11792554315222212
+      ],
+      "single_run_prediction_95pct": [
+        0.11297602095413938,
+        0.12102222296576175
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "vina": {
+      "paper": -6.797,
+      "runs": [
+        -6.851656492248062,
+        -6.828772727272727,
+        -6.835548753931769
+      ],
+      "mean": -6.838659324484186,
+      "run_sd": 0.011754718700707578,
+      "mean_minus_paper": -0.0416593244841863,
+      "observed_range": [
+        -6.851656492248062,
+        -6.828772727272727
+      ],
+      "single_run_prediction_95pct": [
+        -6.897060004514351,
+        -6.780258644454021
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": true
+    },
+    "qed": {
+      "paper": 0.614,
+      "runs": [
+        0.6278731910687653,
+        0.6271245333266646,
+        0.6303013962091044
+      ],
+      "mean": 0.6284330402015114,
+      "run_sd": 0.001660779254456591,
+      "mean_minus_paper": 0.014433040201511371,
+      "observed_range": [
+        0.6271245333266646,
+        0.6303013962091044
+      ],
+      "single_run_prediction_95pct": [
+        0.6201818314478372,
+        0.6366842489551855
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "sa": {
+      "paper": 0.626,
+      "runs": [
+        0.6727249629556532,
+        0.6728305109525542,
+        0.6733262747398919
+      ],
+      "mean": 0.6729605828826998,
+      "run_sd": 0.00032106540723805295,
+      "mean_minus_paper": 0.046960582882699775,
+      "observed_range": [
+        0.6727249629556532,
+        0.6733262747398919
+      ],
+      "single_run_prediction_95pct": [
+        0.6713654415106025,
+        0.674555724254797
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "logp": {
+      "paper": 1.781,
+      "runs": [
+        1.7958558042635673,
+        1.7968220654296887,
+        1.8257113452697815
+      ],
+      "mean": 1.8061297383210126,
+      "run_sd": 0.01696504975478551,
+      "mean_minus_paper": 0.02512973832101273,
+      "observed_range": [
+        1.7958558042635673,
+        1.8257113452697815
+      ],
+      "single_run_prediction_95pct": [
+        1.7218426985668904,
+        1.8904167780751349
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "tpsa": {
+      "paper": 96.428,
+      "runs": [
+        97.60753149224807,
+        97.5371728515625,
+        96.51786111783208
+      ],
+      "mean": 97.22085515388089,
+      "run_sd": 0.6098262421542047,
+      "mean_minus_paper": 0.7928551538808932,
+      "observed_range": [
+        96.51786111783208,
+        97.60753149224807
+      ],
+      "single_run_prediction_95pct": [
+        94.19107042241794,
+        100.25063988534384
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "js_cc": {
+      "paper": 0.0136,
+      "runs": [
+        0.006191506903718709,
+        0.006059526460048598,
+        0.006517676588727402
+      ],
+      "mean": 0.00625623665083157,
+      "run_sd": 0.00023583434911622248,
+      "mean_minus_paper": -0.007343763349168429,
+      "observed_range": [
+        0.006059526460048598,
+        0.006517676588727402
+      ],
+      "single_run_prediction_95pct": [
+        0.0050845466501146875,
+        0.007427926651548453
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "js_pairs": {
+      "paper": 0.0055,
+      "runs": [
+        0.001632991095396984,
+        0.0016579791420444916,
+        0.0016928967286497594
+      ],
+      "mean": 0.0016612889886970783,
+      "run_sd": 3.0089658314805378e-05,
+      "mean_minus_paper": -0.003838711011302921,
+      "observed_range": [
+        0.001632991095396984,
+        0.0016928967286497594
+      ],
+      "single_run_prediction_95pct": [
+        0.0015117952787919511,
+        0.0018107826986022055
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "mean_rings": {
+      "paper": 3.06,
+      "runs": [
+        3.05765503875969,
+        3.060791015625,
+        3.0585531091217035
+      ],
+      "mean": 3.058999721168798,
+      "run_sd": 0.0016149874505385579,
+      "mean_minus_paper": -0.0010002788312020172,
+      "observed_range": [
+        3.05765503875969,
+        3.060791015625
+      ],
+      "single_run_prediction_95pct": [
+        3.050976018709125,
+        3.0670234236284712
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "median_mmff_rmsd": {
+      "paper": 1.1,
+      "runs": [
+        0.9316189668551242,
+        0.9145395742263183,
+        0.9321496845207863
+      ],
+      "mean": 0.9261027418674096,
+      "run_sd": 0.010017512152832544,
+      "mean_minus_paper": -0.1738972581325905,
+      "observed_range": [
+        0.9145395742263183,
+        0.9321496845207863
+      ],
+      "single_run_prediction_95pct": [
+        0.8763329824344892,
+        0.97587250130033
+      ],
+      "paper_inside_prediction_interval": false,
+      "all_runs_as_good_or_better": true
+    },
+    "tpsa_sd": {
+      "paper": 78.15,
+      "runs": [
+        76.75553001430967,
+        76.78704734622735,
+        74.13854012840899
+      ],
+      "mean": 75.89370582964868,
+      "run_sd": 1.520099771284417,
+      "mean_minus_paper": -2.2562941703513246,
+      "observed_range": [
+        74.13854012840899,
+        76.78704734622735
+      ],
+      "single_run_prediction_95pct": [
+        68.34143149480093,
+        83.44598016449643
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    },
+    "logp_sd": {
+      "paper": 2.37,
+      "runs": [
+        2.3771236984232056,
+        2.3637701857772715,
+        2.329304698749663
+      ],
+      "mean": 2.35673286098338,
+      "run_sd": 0.024674017460389473,
+      "mean_minus_paper": -0.013267139016619911,
+      "observed_range": [
+        2.329304698749663,
+        2.3771236984232056
+      ],
+      "single_run_prediction_95pct": [
+        2.23414554643742,
+        2.4793201755293404
+      ],
+      "paper_inside_prediction_interval": true,
+      "all_runs_as_good_or_better": false
+    }
+  },
+  "cases": {
+    "1G5S": {
+      "vina": {
+        "paper": -9.012,
+        "runs": [
+          -10.678,
+          -10.393,
+          -10.603
+        ],
+        "mean": -10.558,
+        "run_sd": 0.14773286702694147,
+        "mean_minus_paper": -1.5459999999999994,
+        "observed_range": [
+          -10.678,
+          -10.393
+        ],
+        "single_run_prediction_95pct": [
+          -11.291977572484148,
+          -9.824022427515851
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "qed": {
+        "paper": 0.849,
+        "runs": [
+          0.8600765015802728,
+          0.8434287519304439,
+          0.8600765015802728
+        ],
+        "mean": 0.8545272516969965,
+        "run_sd": 0.009611582741730245,
+        "mean_minus_paper": 0.005527251696996527,
+        "observed_range": [
+          0.8434287519304439,
+          0.8600765015802728
+        ],
+        "single_run_prediction_95pct": [
+          0.8067742613809068,
+          0.9022802420130862
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      },
+      "sa": {
+        "paper": 0.747,
+        "runs": [
+          0.7083434548688543,
+          0.7428042357635969,
+          0.708958839484239
+        ],
+        "mean": 0.7200355100388967,
+        "run_sd": 0.019720695421337964,
+        "mean_minus_paper": -0.026964489961103344,
+        "observed_range": [
+          0.7083434548688543,
+          0.7428042357635969
+        ],
+        "single_run_prediction_95pct": [
+          0.6220576636439354,
+          0.8180133564338579
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      }
+    },
+    "3CTJ": {
+      "vina": {
+        "paper": -9.234,
+        "runs": [
+          -9.006,
+          -8.997,
+          -9.101
+        ],
+        "mean": -9.034666666666666,
+        "run_sd": 0.05762233363317897,
+        "mean_minus_paper": 0.19933333333333358,
+        "observed_range": [
+          -9.101,
+          -8.997
+        ],
+        "single_run_prediction_95pct": [
+          -9.320950290697597,
+          -8.748383042635735
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      },
+      "qed": {
+        "paper": 0.739,
+        "runs": [
+          0.88699402873823,
+          0.88699402873823,
+          0.88699402873823
+        ],
+        "mean": 0.88699402873823,
+        "run_sd": 0.0,
+        "mean_minus_paper": 0.14799402873822998,
+        "observed_range": [
+          0.88699402873823,
+          0.88699402873823
+        ],
+        "single_run_prediction_95pct": [
+          0.88699402873823,
+          0.88699402873823
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.74,
+        "runs": [
+          0.7339048033968694,
+          0.7389710322899276,
+          0.7389710322899276
+        ],
+        "mean": 0.7372822893255747,
+        "run_sd": 0.002924988615183405,
+        "mean_minus_paper": -0.0027177106744252777,
+        "observed_range": [
+          0.7339048033968694,
+          0.7389710322899276
+        ],
+        "single_run_prediction_95pct": [
+          0.7227501402749199,
+          0.7518144383762295
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      }
+    },
+    "1H00": {
+      "vina": {
+        "paper": -8.925,
+        "runs": [
+          -9.441,
+          -9.445,
+          -9.365
+        ],
+        "mean": -9.417000000000002,
+        "run_sd": 0.04507771067833874,
+        "mean_minus_paper": -0.4920000000000009,
+        "observed_range": [
+          -9.445,
+          -9.365
+        ],
+        "single_run_prediction_95pct": [
+          -9.64095848210809,
+          -9.193041517891913
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "qed": {
+        "paper": 0.843,
+        "runs": [
+          0.8653093197788606,
+          0.8653093197788606,
+          0.8653093197788606
+        ],
+        "mean": 0.8653093197788606,
+        "run_sd": 0.0,
+        "mean_minus_paper": 0.022309319778860637,
+        "observed_range": [
+          0.8653093197788606,
+          0.8653093197788606
+        ],
+        "single_run_prediction_95pct": [
+          0.8653093197788606,
+          0.8653093197788606
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.71,
+        "runs": [
+          0.7428616667588438,
+          0.7428616667588438,
+          0.7428616667588438
+        ],
+        "mean": 0.7428616667588438,
+        "run_sd": 0.0,
+        "mean_minus_paper": 0.03286166675884383,
+        "observed_range": [
+          0.7428616667588438,
+          0.7428616667588438
+        ],
+        "single_run_prediction_95pct": [
+          0.7428616667588438,
+          0.7428616667588438
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      }
+    },
+    "7S15": {
+      "vina": {
+        "paper": -10.543,
+        "runs": [
+          -10.91,
+          -10.454,
+          -10.588
+        ],
+        "mean": -10.650666666666666,
+        "run_sd": 0.23437007772608962,
+        "mean_minus_paper": -0.1076666666666668,
+        "observed_range": [
+          -10.91,
+          -10.454
+        ],
+        "single_run_prediction_95pct": [
+          -11.815081763822707,
+          -9.486251569510625
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      },
+      "qed": {
+        "paper": 0.632,
+        "runs": [
+          0.8274322789360802,
+          0.8274322789360802,
+          0.7674296986297552
+        ],
+        "mean": 0.8074314188339718,
+        "run_sd": 0.034642505891928875,
+        "mean_minus_paper": 0.17543141883397184,
+        "observed_range": [
+          0.7674296986297552,
+          0.8274322789360802
+        ],
+        "single_run_prediction_95pct": [
+          0.6353179082047578,
+          0.9795449294631859
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.62,
+        "runs": [
+          0.6726097114306628,
+          0.6739722360854952,
+          0.6841230834980842
+        ],
+        "mean": 0.6769016770047473,
+        "run_sd": 0.006290918229103068,
+        "mean_minus_paper": 0.05690167700474735,
+        "observed_range": [
+          0.6726097114306628,
+          0.6841230834980842
+        ],
+        "single_run_prediction_95pct": [
+          0.6456466625762296,
+          0.7081566914332651
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      }
+    }
+  },
+  "refined_cases": {
+    "1G5S": {
+      "vina": {
+        "paper": -9.012,
+        "runs": [
+          -10.678,
+          -10.934,
+          -10.603
+        ],
+        "mean": -10.738333333333335,
+        "run_sd": 0.17355210552837777,
+        "mean_minus_paper": -1.7263333333333346,
+        "observed_range": [
+          -10.934,
+          -10.603
+        ],
+        "single_run_prediction_95pct": [
+          -11.600587993916083,
+          -9.876078672750587
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "qed": {
+        "paper": 0.849,
+        "runs": [
+          0.8600765015802728,
+          0.8201604362942466,
+          0.8600765015802728
+        ],
+        "mean": 0.8467711464849308,
+        "run_sd": 0.023045551037877907,
+        "mean_minus_paper": -0.0022288535150691846,
+        "observed_range": [
+          0.8201604362942466,
+          0.8600765015802728
+        ],
+        "single_run_prediction_95pct": [
+          0.7322745016438308,
+          0.9612677913260308
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      },
+      "sa": {
+        "paper": 0.747,
+        "runs": [
+          0.7083434548688543,
+          0.73166660910544,
+          0.708958839484239
+        ],
+        "mean": 0.7163229678195111,
+        "run_sd": 0.01329154507533491,
+        "mean_minus_paper": -0.030677032180488895,
+        "observed_range": [
+          0.7083434548688543,
+          0.73166660910544
+        ],
+        "single_run_prediction_95pct": [
+          0.6502869110821918,
+          0.7823590245568304
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      }
+    },
+    "3CTJ": {
+      "vina": {
+        "paper": -9.234,
+        "runs": [
+          -9.112,
+          -9.055,
+          -9.101
+        ],
+        "mean": -9.089333333333334,
+        "run_sd": 0.030237945256471305,
+        "mean_minus_paper": 0.14466666666666583,
+        "observed_range": [
+          -9.112,
+          -9.055
+        ],
+        "single_run_prediction_95pct": [
+          -9.239563773606358,
+          -8.93910289306031
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      },
+      "qed": {
+        "paper": 0.739,
+        "runs": [
+          0.9116553716012876,
+          0.8445950318624924,
+          0.88699402873823
+        ],
+        "mean": 0.88108147740067,
+        "run_sd": 0.03391888838037179,
+        "mean_minus_paper": 0.14208147740067,
+        "observed_range": [
+          0.8445950318624924,
+          0.9116553716012876
+        ],
+        "single_run_prediction_95pct": [
+          0.7125630978700951,
+          1.0495998569312448
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.74,
+        "runs": [
+          0.7407003761346326,
+          0.7296149060491622,
+          0.7389710322899276
+        ],
+        "mean": 0.7364287714912408,
+        "run_sd": 0.005963994402275127,
+        "mean_minus_paper": -0.003571228508759239,
+        "observed_range": [
+          0.7296149060491622,
+          0.7407003761346326
+        ],
+        "single_run_prediction_95pct": [
+          0.7067980046768889,
+          0.7660595383055926
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": false
+      }
+    },
+    "1H00": {
+      "vina": {
+        "paper": -8.925,
+        "runs": [
+          -10.248,
+          -9.746,
+          -10.075
+        ],
+        "mean": -10.023,
+        "run_sd": 0.25500784301664076,
+        "mean_minus_paper": -1.097999999999999,
+        "observed_range": [
+          -10.248,
+          -9.746
+        ],
+        "single_run_prediction_95pct": [
+          -11.28994919924379,
+          -8.75605080075621
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": true
+      },
+      "qed": {
+        "paper": 0.843,
+        "runs": [
+          0.8444249918240069,
+          0.8441345353727863,
+          0.8444249918240069
+        ],
+        "mean": 0.8443281730069333,
+        "run_sd": 0.00016769511030008313,
+        "mean_minus_paper": 0.0013281730069333308,
+        "observed_range": [
+          0.8441345353727863,
+          0.8444249918240069
+        ],
+        "single_run_prediction_95pct": [
+          0.8434950175117985,
+          0.8451613285020682
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.71,
+        "runs": [
+          0.7433625353587385,
+          0.7280592964923418,
+          0.7433625353587385
+        ],
+        "mean": 0.7382614557366063,
+        "run_sd": 0.008835329078987295,
+        "mean_minus_paper": 0.028261455736606322,
+        "observed_range": [
+          0.7280592964923418,
+          0.7433625353587385
+        ],
+        "single_run_prediction_95pct": [
+          0.694365107415477,
+          0.7821578040577356
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": true
+      }
+    },
+    "7S15": {
+      "vina": {
+        "paper": -10.543,
+        "runs": [
+          -11.107,
+          -11.214,
+          -10.727
+        ],
+        "mean": -11.016,
+        "run_sd": 0.25593553875927416,
+        "mean_minus_paper": -0.47300000000000075,
+        "observed_range": [
+          -11.214,
+          -10.727
+        ],
+        "single_run_prediction_95pct": [
+          -12.287558247202345,
+          -9.744441752797655
+        ],
+        "paper_inside_prediction_interval": true,
+        "all_runs_as_good_or_better": true
+      },
+      "qed": {
+        "paper": 0.632,
+        "runs": [
+          0.7916984726649107,
+          0.7916984726649107,
+          0.7861399894073985
+        ],
+        "mean": 0.7898456449124066,
+        "run_sd": 0.0032091918050106854,
+        "mean_minus_paper": 0.1578456449124066,
+        "observed_range": [
+          0.7861399894073985,
+          0.7916984726649107
+        ],
+        "single_run_prediction_95pct": [
+          0.7739014961384699,
+          0.8057897936863433
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      },
+      "sa": {
+        "paper": 0.62,
+        "runs": [
+          0.66320279657375,
+          0.6623637581122117,
+          0.6632007058757066
+        ],
+        "mean": 0.6629224201872228,
+        "run_sd": 0.0004838166783982584,
+        "mean_minus_paper": 0.04292242018722281,
+        "observed_range": [
+          0.6623637581122117,
+          0.66320279657375
+        ],
+        "single_run_prediction_95pct": [
+          0.6605186856744868,
+          0.6653261546999588
+        ],
+        "paper_inside_prediction_interval": false,
+        "all_runs_as_good_or_better": true
+      }
+    }
+  },
+  "interval_scope": "Variation across independent draws from one fitted pipeline on fixed pockets",
+  "refinement_protocol": {
+    "finalists": 8,
+    "edits_per_finalist": 16,
+    "carbon_substitutions": true,
+    "binary_sha256": "08eef4d420f0923f61c6a8ed8194009e618275d00ce62a53b15bf2b07f2b4a6b"
+  }
+}

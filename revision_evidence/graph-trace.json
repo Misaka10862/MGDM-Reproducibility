@@ -1,0 +1,150 @@
+{
+  "checkpoint_step": 20000,
+  "graph_and_predictions_match": true,
+  "records": [
+    {
+      "index": 0,
+      "ligand_nodes": 26,
+      "sdf_covalent_directed_edges": 54,
+      "auxiliary_directed_edges": 650,
+      "local_targets": 650,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 6032,
+          "protein_protein": 4536
+        },
+        "short": {
+          "total": 1262,
+          "protein_protein": 1104
+        }
+      }
+    },
+    {
+      "index": 1,
+      "ligand_nodes": 31,
+      "sdf_covalent_directed_edges": 72,
+      "auxiliary_directed_edges": 930,
+      "local_targets": 930,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 7174,
+          "protein_protein": 5276
+        },
+        "short": {
+          "total": 1344,
+          "protein_protein": 1130
+        }
+      }
+    },
+    {
+      "index": 10,
+      "ligand_nodes": 29,
+      "sdf_covalent_directed_edges": 64,
+      "auxiliary_directed_edges": 812,
+      "local_targets": 812,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 6128,
+          "protein_protein": 4928
+        },
+        "short": {
+          "total": 1286,
+          "protein_protein": 1100
+        }
+      }
+    },
+    {
+      "index": 100,
+      "ligand_nodes": 21,
+      "sdf_covalent_directed_edges": 46,
+      "auxiliary_directed_edges": 420,
+      "local_targets": 420,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 5974,
+          "protein_protein": 4810
+        },
+        "short": {
+          "total": 1138,
+          "protein_protein": 996
+        }
+      }
+    },
+    {
+      "index": 1000,
+      "ligand_nodes": 22,
+      "sdf_covalent_directed_edges": 50,
+      "auxiliary_directed_edges": 462,
+      "local_targets": 462,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 5696,
+          "protein_protein": 4210
+        },
+        "short": {
+          "total": 1080,
+          "protein_protein": 922
+        }
+      }
+    },
+    {
+      "index": 5000,
+      "ligand_nodes": 28,
+      "sdf_covalent_directed_edges": 60,
+      "auxiliary_directed_edges": 756,
+      "local_targets": 756,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 5204,
+          "protein_protein": 3862
+        },
+        "short": {
+          "total": 1058,
+          "protein_protein": 892
+        }
+      }
+    },
+    {
+      "index": 10000,
+      "ligand_nodes": 19,
+      "sdf_covalent_directed_edges": 42,
+      "auxiliary_directed_edges": 342,
+      "local_targets": 342,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 6486,
+          "protein_protein": 5154
+        },
+        "short": {
+          "total": 1208,
+          "protein_protein": 1092
+        }
+      }
+    },
+    {
+      "index": 20000,
+      "ligand_nodes": 27,
+      "sdf_covalent_directed_edges": 58,
+      "auxiliary_directed_edges": 702,
+      "local_targets": 702,
+      "global_targets": 0,
+      "message_edges": {
+        "long": {
+          "total": 7170,
+          "protein_protein": 5492
+        },
+        "short": {
+          "total": 1264,
+          "protein_protein": 1104
+        }
+      }
+    }
+  ]
+}

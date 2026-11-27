@@ -1,0 +1,116 @@
+{
+  "posebusters": "0.6.5",
+  "rdkit": "2024.9.6",
+  "checks": "mol preset excluding energy_ratio",
+  "mmff_max_iterations": 500,
+  "mgdm": {
+    "n": 3940,
+    "checks": {
+      "bond_lengths": {
+        "pass_": 3437,
+        "fail": 503,
+        "missing": 0
+      },
+      "bond_angles": {
+        "pass_": 3213,
+        "fail": 727,
+        "missing": 0
+      },
+      "internal_steric_clash": {
+        "pass_": 3897,
+        "fail": 43,
+        "missing": 0
+      },
+      "aromatic_ring_flatness": {
+        "pass_": 3933,
+        "fail": 7,
+        "missing": 0
+      },
+      "non-aromatic_ring_non-flatness": {
+        "pass_": 3940,
+        "fail": 0,
+        "missing": 0
+      },
+      "double_bond_flatness": {
+        "pass_": 3921,
+        "fail": 19,
+        "missing": 0
+      }
+    },
+    "all_three_geometry_pass": 3142,
+    "all_reported_checks_pass": 3119,
+    "mmff_drop_kcal_mol": {
+      "n": 3784,
+      "mean": 1540.0452002354623,
+      "q25_median_q75": [
+        166.10346302442338,
+        429.7223930789935,
+        912.8562046311549
+      ]
+    },
+    "mmff_drop_per_heavy_atom": {
+      "n": 3784,
+      "mean": 68.10977719448803,
+      "q25_median_q75": [
+        12.721597142739792,
+        22.252275885622957,
+        37.16600400608549
+      ]
+    }
+  },
+  "reference": {
+    "n": 100,
+    "checks": {
+      "bond_lengths": {
+        "pass_": 100,
+        "fail": 0,
+        "missing": 0
+      },
+      "bond_angles": {
+        "pass_": 100,
+        "fail": 0,
+        "missing": 0
+      },
+      "internal_steric_clash": {
+        "pass_": 99,
+        "fail": 1,
+        "missing": 0
+      },
+      "aromatic_ring_flatness": {
+        "pass_": 100,
+        "fail": 0,
+        "missing": 0
+      },
+      "non-aromatic_ring_non-flatness": {
+        "pass_": 98,
+        "fail": 2,
+        "missing": 0
+      },
+      "double_bond_flatness": {
+        "pass_": 100,
+        "fail": 0,
+        "missing": 0
+      }
+    },
+    "all_three_geometry_pass": 99,
+    "all_reported_checks_pass": 97,
+    "mmff_drop_kcal_mol": {
+      "n": 99,
+      "mean": 75.3632963903921,
+      "q25_median_q75": [
+        28.496514232566504,
+        65.47674463370797,
+        106.88275788977475
+      ]
+    },
+    "mmff_drop_per_heavy_atom": {
+      "n": 99,
+      "mean": 3.230038190391105,
+      "q25_median_q75": [
+        1.74534198327341,
+        3.015987275833583,
+        4.439035636070569
+      ]
+    }
+  }
+}

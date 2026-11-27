@@ -1,0 +1,75 @@
+dataset:
+  name: crossdock
+  path: /root/autodl-tmp/mgdm-reproduction/data/crossdocked_pocket10
+  split: /root/autodl-tmp/mgdm-reproduction/data/pocket2mol_split.pt
+  type: pl
+model:
+  atom_num_emb: false
+  atom_type: 10
+  beta_end: 0.002
+  beta_schedule: sigmoid
+  beta_start: 1.0e-07
+  context: None
+  cutoff: 3.0
+  edge_encoder: mlp
+  edge_order: 3
+  encoder_cutoff: 6.0
+  encoder_type: painn
+  feats_dim: 5
+  g_cutoff: 6.0
+  hidden_dim: 128
+  m_dim: 128
+  mlp_act: relu
+  network: mgdm_adapter_pocket
+  norm_coors: true
+  num_atom: 10
+  num_convs: 3
+  num_convs_local: 3
+  num_diffusion_timesteps: 1000
+  num_layer: 9
+  protein_feature_dim: 31
+  protein_hidden_dim: 128
+  protein_num_convs: 2
+  smooth_conv: false
+  soft_edge: true
+  time_emb: true
+  type: diffusion
+  vae_context: false
+reproduction:
+  bf16: true
+  eval_every: 500
+  val_size: 512
+train:
+  anneal_power: 2.0
+  batch_size: 8
+  max_grad_norm: 10.0
+  max_iters: 5000
+  num_workers: 4
+  optimizer:
+    beta1: 0.95
+    beta2: 0.999
+    lr: 0.0001
+    type: adam
+    weight_decay: 0.0
+  scheduler:
+    factor: 0.6
+    min_lr: 1.0e-06
+    patience: 10
+    type: plateau
+  seed: 2024
+  transform:
+    contrastive:
+      num_fake: 50
+      num_real: 50
+      pos_fake_std: 2.0
+      pos_real_std: 0.05
+    mask:
+      max_ratio: 1.2
+      min_num_masked: 1
+      min_num_unmasked: 0
+      min_ratio: 0.0
+      p_bfs: 0.25
+      p_invbfs: 0.25
+      p_random: 0.5
+      type: mixed
+  val_freq: 10
